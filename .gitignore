@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (contains secrets — never commit)
+.env.local
+.env*.local
+
+# Android build output
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+
+# OS / editor
+.DS_Store
+Thumbs.db
